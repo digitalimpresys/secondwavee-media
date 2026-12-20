@@ -8,3 +8,4 @@ The video files are attached to the releases.
 - `videos/secondwavee-how-to-sell.mp4` - how to sell a used boat part
 - `videos/secondwavee-request-a-part.mp4` - can't find a part? Post a request
 - `videos/secondwavee-find-by-oem.mp4` - find the exact part with its OEM number
+- `videos/secondwavee-presentation.mp4` - what SecondWavee is
